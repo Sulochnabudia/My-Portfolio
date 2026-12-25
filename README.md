@@ -3,7 +3,7 @@
 Personal portfolio website showcasing my projects, work experience, and technical skills as a **Full Stack Developer (MERN)** and **Frontend Developer**.
 
 ## Live Website
-- **Vercel Link:** [my-portfolio-wheat-sigma-34.vercel.app]
+- **Vercel Link:** [https://my-portfolio-wheat-sigma-34.vercel.app]
 
 ## Tech Stack
 - **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Tailwind CSS, Bootstrap
