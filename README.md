@@ -1,4 +1,4 @@
-# Sulochna Budia — Developer Portfolio
+# Sulochna Budiya — Developer Portfolio
 
 Personal portfolio website showcasing my projects, work experience, and technical skills as a **Full Stack Developer (MERN)** and **Frontend Developer**.
 
